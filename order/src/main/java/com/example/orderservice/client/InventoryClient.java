@@ -16,7 +16,7 @@ public class InventoryClient {
     }
 
     public boolean checkItemAvailability(String itemCode) {
-        String url = "http://localhost:8081/inventory/items/" + itemCode;
+        String url = "http://inventory:8081/inventory/items/" + itemCode;
         try {
             InventoryItemDto response = restTemplate.getForObject(url, InventoryItemDto.class);
             return true;
@@ -26,7 +26,7 @@ public class InventoryClient {
     }
 
     public boolean decreaseStock(String itemCode, int quantity) {
-        String url = "http://localhost:8081/inventory/items/" + itemCode + "/decrease/" + quantity;
+        String url = "http://inventory:8081/inventory/items/" + itemCode + "/decrease/" + quantity;
         try {
             StockUpdateResponse response = restTemplate.postForObject(url, null, StockUpdateResponse.class);
             return true;
