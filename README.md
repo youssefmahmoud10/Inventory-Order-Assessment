@@ -35,7 +35,7 @@ inventory-order-microservices/
 
 1. **Clone the repository:**
    
-  `git clone https://github.com/yourusername/inventory-order-microservices.git`  
+  `git clone https://github.com/youssefmahmoud10/Inventory-Order-Assessment.git`  
   `cd inventory-order-microservices`
 
 
@@ -60,7 +60,7 @@ This will start both services in containers:
 
 - Inventory Service → http://localhost:8081
 
-- Order Service → http://localhost:8082
+- Order Service → http://localhost:8080
 
 
 
@@ -89,7 +89,7 @@ Decrease stock for an item if stock is available.
 
 ----
 
-### 🛒 Order Service – `http://localhost:8082`  
+### 🛒 Order Service – `http://localhost:8080`  
 `GET /orders/ls`
 
 Returns a list of all orders placed.
@@ -138,7 +138,10 @@ Example: Create Order with cURL
 
 - Maven
 
-- Docker & Docker Compose    
+- Docker & Docker Compose  
+  
+- **Swagger / Springdoc OpenAPI** – for interactive API documentation
+
 
 ---
 
